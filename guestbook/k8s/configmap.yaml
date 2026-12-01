@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: guestbook-config
+data:
+  APP_TITLE: "DevOps Week 11 - ConfigMap Test"
+  THEME_COLOR: "#7C3AED"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
